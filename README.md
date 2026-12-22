@@ -47,6 +47,12 @@ Typed queries, mutations & subscriptions over the native Fetch API, with optiona
 
 ---
 
+## Upgrading to 2.0.0
+
+Handle nullable rows and elements independently. Use `undefined` for a server default and `null` to clear a nullable variable. Update exact TanStack keys to use a variables object in the second position for nullable positional queries. Clear old persisted keys.
+
+[Release notes](CHANGELOG.md)
+
 ## Installation
 
 ```bash

@@ -2,6 +2,14 @@
 
 All notable changes to `@metaengine/graphql-react` will be documented in this file.
 
+## [2.0.0]
+
+Generated clients preserve nested list nullability and let the server apply omitted defaults. Nullable positional query keys distinguish omitted variables from null.
+
+**Migration** Handle nullable rows and elements independently. Use `undefined` for a server default and `null` to clear a nullable variable. Update exact TanStack keys to use a variables object in the second position for nullable positional queries. Clear old persisted keys.
+
+[Generator 2.0.0](https://www.nuget.org/packages/MetaEngine.TypeScript.GraphQL.React/2.0.0)
+
 ## [1.0.1] - 2026-12-01
 
 Maintenance release. Updated package publishing metadata. No changes to the CLI or generated output.
